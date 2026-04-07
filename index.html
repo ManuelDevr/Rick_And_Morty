@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty - Character Viewer</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="shortcut icon" href="img/Icon.png" type="image/x-icon">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Rick & Morty</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="active" data-section="characters">Characters</a></li>
+                    <li><a href="#" data-section="locations">Locations</a></li>
+                    <li><a href="#" data-section="episodes">Episodes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Rick & Morty Explorer</h1>
+                <div class="filters">
+                    <input type="text" id="search-input" placeholder="Search characters...">
+                    <select id="status-filter">
+                        <option value="">All Statuses</option>
+                        <option value="alive">Alive</option>
+                        <option value="dead">Dead</option>
+                        <option value="unknown">Unknown</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="content container">
+            <div id="character-grid" class="grid">
+                <!-- Character cards will be injected here -->
+            </div>
+            <div id="sentinel" class="loading-indicator">
+                <div class="spinner"></div>
+                <span>Loading more...</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rick & Morty Explorer. Creado por <strong>Manuel Nole</strong></p>
+            <p>Datos proporcionados por <a href="https://rickandmortyapi.com/" target="_blank">The Rick and Morty API</a></p>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
