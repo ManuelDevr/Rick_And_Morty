@@ -27,7 +27,4 @@ Esta página es un explorador interactivo de la serie "Rick and Morty" que usa l
 
 ## Cómo usar
 
-1. Abrir `index.html` en el navegador.
-2. Usar la barra de búsqueda para encontrar personajes.
-3. Usar el filtro de estado para refinar los resultados.
-4. Cambiar entre las pestañas de personajes, ubicaciones y episodios.
+- Ingresar a la url: https://manueldevr.github.io/Rick_And_Morty/
